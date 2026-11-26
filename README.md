@@ -72,15 +72,16 @@ MailSenpai is an Italian email service for businesses, operating since 2016 with
 
 Everything profiled for SMTP Senpai (MailSenpai) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mailsenpai/](https://apis.io/providers/mailsenpai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (8)
 
 - [SMTP Senpai (MailSenpai) Account API](https://apis.io/apis/mailsenpai/mailsenpai-account-api/) — The Account API from SMTP Senpai (MailSenpai) — 1 operation(s) for account.
 - [SMTP Senpai (MailSenpai) Log API](https://apis.io/apis/mailsenpai/mailsenpai-log-api/) — The Log API from SMTP Senpai (MailSenpai) — 2 operation(s) for log.
 - [SMTP Senpai (MailSenpai) Sending API](https://apis.io/apis/mailsenpai/mailsenpai-sending-api/) — The Sending API from SMTP Senpai (MailSenpai) — 1 operation(s) for sending.
-- [SMTP Senpai (MailSenpai) SMTP Senpai API](https://apis.io/apis/mailsenpai/mailsenpai-smtp-senpai-api-api/) — The SMTP Senpai API API from SMTP Senpai (MailSenpai) — 0 operation(s) for smtp senpai api.
 - [SMTP Senpai (MailSenpai) Suppression API](https://apis.io/apis/mailsenpai/mailsenpai-suppression-api/) — The Suppression API from SMTP Senpai (MailSenpai) — 3 operation(s) for suppression.
 - [SMTP Senpai (MailSenpai) Webhooks API](https://apis.io/apis/mailsenpai/mailsenpai-webhooks-api/) — The Webhooks API from SMTP Senpai (MailSenpai) — 2 operation(s) for webhooks.
 - [SMTP Senpai (MailSenpai) Website forms API](https://apis.io/apis/mailsenpai/mailsenpai-website-forms-api/) — The Website forms API from SMTP Senpai (MailSenpai) — 1 operation(s) for website forms.
+- [SMTP Senpai (MailSenpai) Account API](https://apis.io/apis/mailsenpai/mailsenpai-account-api/) — The Account API from SMTP Senpai (MailSenpai) — 1 operation(s) for account.
+- [SMTP Senpai (MailSenpai) Log API](https://apis.io/apis/mailsenpai/mailsenpai-log-api/) — The Log API from SMTP Senpai (MailSenpai) — 2 operation(s) for log.
 
 ### Published properties
 
@@ -92,22 +93,31 @@ Event-driven and webhook contracts.
 
 - [Mailsenpai Webhooks](https://apis.io/asyncapis/mailsenpai/mailsenpai-webhooks/)
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [mailsenpai-mcp.yml](https://apis.io/servers/mailsenpai/mailsenpai-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Mailsenpai Agentic Access](https://apis.io/agentic-access/mailsenpai/mailsenpai-agentic-access/)
+- [SMTP Senpai (MailSenpai) Agentic Access](https://apis.io/agentic-access/mailsenpai/mailsenpai-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (9)
 
 The data models the API reads and writes.
 
 - [Conteggi](https://apis.io/schemas/mailsenpai/mailsenpai-conteggi/)
+- [Esito](https://apis.io/schemas/mailsenpai/mailsenpai-esito/)
 - [Evento](https://apis.io/schemas/mailsenpai/mailsenpai-evento/)
 - [InvioMulti](https://apis.io/schemas/mailsenpai/mailsenpai-invio-multi/)
 - [InvioRichiesta](https://apis.io/schemas/mailsenpai/mailsenpai-invio-richiesta/)
 - [ModuloCampi](https://apis.io/schemas/mailsenpai/mailsenpai-modulo-campi/)
+- [Soppresso](https://apis.io/schemas/mailsenpai/mailsenpai-soppresso/)
 - [Stato](https://apis.io/schemas/mailsenpai/mailsenpai-stato/)
+- [Webhook](https://apis.io/schemas/mailsenpai/mailsenpai-webhook/)
 
 #### JSON-LD (1)
 
@@ -125,14 +135,21 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Mailsenpai Authentication](https://apis.io/security/mailsenpai/mailsenpai-authentication/)
-- [Mailsenpai Domain Security](https://apis.io/security/mailsenpai/mailsenpai-domain-security/)
+- [SMTP Senpai (MailSenpai) Authentication](https://apis.io/security/mailsenpai/mailsenpai-authentication/)
+- [SMTP Senpai (MailSenpai) Domain Security](https://apis.io/security/mailsenpai/mailsenpai-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Mailsenpai Plans Pricing](https://apis.io/plans/mailsenpai/mailsenpai-plans-pricing/)
+- [SMTP Senpai (MailSenpai) Plans Pricing](https://apis.io/plans/mailsenpai/mailsenpai-plans-pricing/)
+- [SMTP Senpai (MailSenpai) Price Estimates](https://apis.io/plans/mailsenpai/mailsenpai-price-estimates/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [SMTP Senpai (MailSenpai) Finops](https://apis.io/finops/mailsenpai/mailsenpai-finops/)
 
 ## Where to find this API
 
