@@ -1,4 +1,4 @@
-# SMTP Senpai (MailSenpai)
+# MailSenpai
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,24 +64,22 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-MailSenpai is an Italian email service for businesses, operating since 2016 with servers and data hosted in the European Union. It offers two products: an email marketing platform for newsletters and campaigns, and SMTP Senpai, a transactional email relay service with REST API and SMTP access. The service supports Italian and English support, provides DKIM signing, SPF/DKIM/DMARC checks, and detailed sending logs. Plans are tiered with a free trial and pricing in euros, targeting B2B outreach and marketing automation.
+MailSenpai offers two distinct products: MailSenpai for email marketing, and SMTP Senpai for transactional email over authenticated SMTP or REST API. SMTP Senpai is not the route for marketing or cold-email campaigns. Product-specific limits, access requirements and prices are documented on the linked service pages. MailSenpai is an Italian email service with servers and data in the European Union, and its official remote MCP server (OAuth) serves the email marketing platform.
 
-**Areas:** Email Marketing · B2B outreach · SMTP relay · Artificial Intelligence · Newsletter platform
+**Areas:** Email Marketing · SMTP relay · Artificial Intelligence · Newsletter platform · Transactional Email
 
-## SMTP Senpai (MailSenpai) on APIs.io
+## MailSenpai on APIs.io
 
-Everything profiled for SMTP Senpai (MailSenpai) is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mailsenpai/](https://apis.io/providers/mailsenpai/)** — or go straight to one of the APIs or properties below.
+Everything profiled for MailSenpai is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/mailsenpai/](https://apis.io/providers/mailsenpai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (8)
+### APIs (6)
 
-- [SMTP Senpai (MailSenpai) Account API](https://apis.io/apis/mailsenpai/mailsenpai-account-api/) — The Account API from SMTP Senpai (MailSenpai) — 1 operation(s) for account.
-- [SMTP Senpai (MailSenpai) Log API](https://apis.io/apis/mailsenpai/mailsenpai-log-api/) — The Log API from SMTP Senpai (MailSenpai) — 2 operation(s) for log.
-- [SMTP Senpai (MailSenpai) Sending API](https://apis.io/apis/mailsenpai/mailsenpai-sending-api/) — The Sending API from SMTP Senpai (MailSenpai) — 1 operation(s) for sending.
-- [SMTP Senpai (MailSenpai) Suppression API](https://apis.io/apis/mailsenpai/mailsenpai-suppression-api/) — The Suppression API from SMTP Senpai (MailSenpai) — 3 operation(s) for suppression.
-- [SMTP Senpai (MailSenpai) Webhooks API](https://apis.io/apis/mailsenpai/mailsenpai-webhooks-api/) — The Webhooks API from SMTP Senpai (MailSenpai) — 2 operation(s) for webhooks.
-- [SMTP Senpai (MailSenpai) Website forms API](https://apis.io/apis/mailsenpai/mailsenpai-website-forms-api/) — The Website forms API from SMTP Senpai (MailSenpai) — 1 operation(s) for website forms.
-- [SMTP Senpai (MailSenpai) Account API](https://apis.io/apis/mailsenpai/mailsenpai-account-api/) — The Account API from SMTP Senpai (MailSenpai) — 1 operation(s) for account.
-- [SMTP Senpai (MailSenpai) Log API](https://apis.io/apis/mailsenpai/mailsenpai-log-api/) — The Log API from SMTP Senpai (MailSenpai) — 2 operation(s) for log.
+- [SMTP Senpai Log API](https://apis.io/apis/mailsenpai/mailsenpai-log-api/) — The Log surface of the SMTP Senpai REST API, MailSenpai's transactional email relay (authenticated SMTP or REST).
+- [SMTP Senpai Sending API](https://apis.io/apis/mailsenpai/mailsenpai-sending-api/) — The Sending surface of the SMTP Senpai REST API, MailSenpai's transactional email relay (authenticated SMTP or REST).
+- [SMTP Senpai Suppression API](https://apis.io/apis/mailsenpai/mailsenpai-suppression-api/) — The Suppression surface of the SMTP Senpai REST API, MailSenpai's transactional email relay (authenticated SMTP or REST).
+- [SMTP Senpai Webhooks API](https://apis.io/apis/mailsenpai/mailsenpai-webhooks-api/) — The Webhooks surface of the SMTP Senpai REST API, MailSenpai's transactional email relay (authenticated SMTP or REST).
+- [SMTP Senpai Website forms API](https://apis.io/apis/mailsenpai/mailsenpai-website-forms-api/) — The Website forms surface of the SMTP Senpai REST API, MailSenpai's transactional email relay (authenticated SMTP or REST).
+- [MailSenpai Account API](https://apis.io/apis/mailsenpai/mailsenpai-account-api/) — The Account API from MailSenpai, for account.
 
 ### Published properties
 
@@ -103,7 +101,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [SMTP Senpai (MailSenpai) Agentic Access](https://apis.io/agentic-access/mailsenpai/mailsenpai-agentic-access/)
+- [MailSenpai Agentic Access](https://apis.io/agentic-access/mailsenpai/mailsenpai-agentic-access/)
 
 #### JSON Schema (9)
 
@@ -125,31 +123,42 @@ Linked-data contexts for the provider's vocabulary.
 
 - [Mailsenpai Context](https://apis.io/jsonld/mailsenpai/mailsenpai-context/)
 
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [MailSenpai Account Api Phrasing Overlay](https://apis.io/overlays/mailsenpai/mailsenpai-account-api-phrasing-overlay/)
+- [MailSenpai Log Api Phrasing Overlay](https://apis.io/overlays/mailsenpai/mailsenpai-log-api-phrasing-overlay/)
+- [MailSenpai Sending Api Phrasing Overlay](https://apis.io/overlays/mailsenpai/mailsenpai-sending-api-phrasing-overlay/)
+- [MailSenpai Suppression Api Phrasing Overlay](https://apis.io/overlays/mailsenpai/mailsenpai-suppression-api-phrasing-overlay/)
+- [MailSenpai Webhooks Api Phrasing Overlay](https://apis.io/overlays/mailsenpai/mailsenpai-webhooks-api-phrasing-overlay/)
+- [MailSenpai Website Forms Api Phrasing Overlay](https://apis.io/overlays/mailsenpai/mailsenpai-website-forms-api-phrasing-overlay/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
-- [SMTP Senpai (MailSenpai) API Rules](https://apis.io/rules/mailsenpai/mailsenpai-rules/)
+- [MailSenpai API Rules](https://apis.io/rules/mailsenpai/mailsenpai-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [SMTP Senpai (MailSenpai) Authentication](https://apis.io/security/mailsenpai/mailsenpai-authentication/)
-- [SMTP Senpai (MailSenpai) Domain Security](https://apis.io/security/mailsenpai/mailsenpai-domain-security/)
+- [MailSenpai Authentication](https://apis.io/security/mailsenpai/mailsenpai-authentication/)
+- [MailSenpai Domain Security](https://apis.io/security/mailsenpai/mailsenpai-domain-security/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [SMTP Senpai (MailSenpai) Plans Pricing](https://apis.io/plans/mailsenpai/mailsenpai-plans-pricing/)
-- [SMTP Senpai (MailSenpai) Price Estimates](https://apis.io/plans/mailsenpai/mailsenpai-price-estimates/)
+- [MailSenpai Plans Pricing](https://apis.io/plans/mailsenpai/mailsenpai-plans-pricing/)
+- [MailSenpai Price Estimates](https://apis.io/plans/mailsenpai/mailsenpai-price-estimates/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [SMTP Senpai (MailSenpai) Finops](https://apis.io/finops/mailsenpai/mailsenpai-finops/)
+- [MailSenpai Finops](https://apis.io/finops/mailsenpai/mailsenpai-finops/)
 
 ## Where to find this API
 
@@ -168,31 +177,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 59.0** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.7** — strong · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 72.2 |
+| Discoverability | 91.7 |
+| Contract quality | 74.4 |
 | Contract governance | 35.6 |
-| Operational transparency | 18.4 |
+| Operational transparency | 16.7 |
 | Developer ergonomics | 56.5 |
-| Access clarity | 76.3 |
+| Access clarity | 63.8 |
 
-**Agent readiness 52.6** — agent-native
+**Agent readiness 64.0** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -200,10 +209,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
 
@@ -213,7 +227,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SMTP Senpai (MailSenpai): the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for MailSenpai: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
